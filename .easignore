@@ -1,0 +1,28 @@
+# EAS upload ignores local dependencies and generated output.
+node_modules/
+.expo/
+dist/
+web-build/
+.tmp/
+.playwright-mcp/
+expo-*.log
+*.tsbuildinfo
+
+# EAS cloud uses Continuous Native Generation for both platforms.
+# The checked-in Android project remains available for local APK builds and regression checks.
+/android
+/ios
+
+# Local credentials and signing material must never be uploaded.
+.env*.local
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Editor and OS metadata.
+.DS_Store
+*.orig.*

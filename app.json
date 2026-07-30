@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "PetPlan",
+    "slug": "petplan",
+    "version": "4.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "petplan",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.petplan",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "PetPlan 需要访问照片，以选择课表图片并在设备上完成文字识别。"
+      }
+    },
+    "android": {
+      "package": "com.petplan",
+      "versionCode": 4,
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "SCHEDULE_EXACT_ALARM",
+        "READ_MEDIA_IMAGES"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "16.4"
+          }
+        }
+      ],
+      "expo-sqlite",
+      "expo-notifications",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "PetPlan 需要访问照片，以选择课表图片并在设备上完成文字识别。"
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}

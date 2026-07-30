@@ -1,0 +1,51 @@
+- generic [ref=e11] [box=0,0,1042,798]:
+  - generic [ref=e15] [box=0,0,1042,732]:
+    - generic [ref=e16] [box=0,0,1042,93]:
+      - generic [ref=e17] [box=20,18,112,61]:
+        - generic [ref=e18] [box=20,18,112,17]: PetPlan
+        - generic [ref=e19] [box=20,39,112,40]: 今日执行
+      - generic "建议反馈" [ref=e20] [cursor=pointer] [box=978,27,44,44]
+    - generic [ref=e24] [box=0,93,1027,1325]:
+      - generic [ref=e26] [box=41,114,180,78]:
+        - generic [ref=e27] [box=41,114,180,19]: 下一件
+        - generic [ref=e28] [box=41,138,180,29]: 整理今天的学习安排
+        - generic [ref=e29] [box=41,173,180,19]: 09:00
+      - generic [ref=e36] [box=141,261,852,50]:
+        - generic [ref=e37] [box=141,261,852,23]: 星绒
+        - generic [ref=e38] [box=141,291,852,21]: 今天的安排已经在这里啦，一件一件来就好。
+      - generic [ref=e39] [box=20,361,987,92]:
+        - generic [ref=e40] [box=41,382,94,51]
+        - generic [ref=e43] [box=945,389,42,37]: 0%
+      - generic [ref=e44] [box=20,467,987,92]:
+        - generic [ref=e45] [box=41,488,126,51]
+        - generic [ref=e48] [box=915,505,71,17]: 2026-07-31
+      - generic [ref=e49] [box=20,574,987,38]:
+        - generic [ref=e50] [box=20,580,68,25]: 任务状态
+        - generic [ref=e51] [cursor=pointer] [box=927,574,80,38]: 任务
+      - generic [ref=e54] [box=20,626,987,82]:
+        - generic [ref=e55] [box=20,626,987,23]: 进行中
+        - generic [ref=e56] [box=20,659,987,48]: 还没有正在做的任务。
+      - generic [ref=e57] [box=20,721,987,175]:
+        - generic [ref=e58] [box=20,721,987,23]: 待做
+        - generic [ref=e59] [box=20,755,987,142]
+      - generic [ref=e88] [box=20,911,987,82]:
+        - generic [ref=e89] [box=20,911,987,23]: 稍后
+        - generic [ref=e90] [box=20,944,987,48]: 没有稍后提醒的任务。
+      - generic [ref=e91] [box=20,1006,987,82]:
+        - generic [ref=e92] [box=20,1006,987,23]: 已延期
+        - generic [ref=e93] [box=20,1040,987,48]: 没有从前面顺延来的任务。
+      - generic [ref=e94] [box=20,1102,987,82]:
+        - generic [ref=e95] [box=20,1102,987,23]: 已完成
+        - generic [ref=e96] [box=20,1136,987,48]: 完成后会出现在这里。
+      - generic [ref=e97] [box=20,1198,987,93]:
+        - generic [ref=e98] [box=35,1213,958,25]: 今日课程
+        - generic [ref=e99] [box=35,1255,958,21]: 今天没有课程。
+      - generic [ref=e100] [box=20,1305,987,93]:
+        - generic [ref=e101] [box=35,1319,958,25]: 任务历史
+        - generic [ref=e102] [box=35,1362,958,21]: 完成、延期或过往任务会在这里留下记录。
+  - tablist [ref=e104] [box=0,740,1042,47]:
+    - tab "今日" [selected] [ref=e106] [cursor=pointer] [box=0,740,208,47]
+    - tab "计划" [ref=e118] [cursor=pointer] [box=208,740,208,47]
+    - tab "课程" [ref=e128] [cursor=pointer] [box=417,740,208,47]
+    - tab "伙伴" [ref=e138] [cursor=pointer] [box=625,740,208,47]
+    - tab "我的" [ref=e148] [cursor=pointer] [box=834,740,208,47]

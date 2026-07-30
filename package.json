@@ -1,0 +1,91 @@
+{
+  "name": "petplan",
+  "version": "4.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@react-native-community/datetimepicker": "9.1.0",
+    "@react-native-ml-kit/text-recognition": "^2.0.0",
+    "@react-navigation/bottom-tabs": "^7.18.13",
+    "@react-navigation/native": "^7.3.13",
+    "buffer": "^6.0.3",
+    "expo": "~57.0.9",
+    "expo-dev-client": "~57.0.10",
+    "expo-document-picker": "~57.0.1",
+    "expo-build-properties": "~57.0.8",
+    "expo-file-system": "~57.0.1",
+    "expo-image-picker": "~57.0.7",
+    "expo-notifications": "~57.0.8",
+    "expo-splash-screen": "~57.0.5",
+    "expo-sqlite": "~57.0.1",
+    "expo-status-bar": "~57.0.1",
+    "iconv-lite": "^0.7.3",
+    "lucide-react-native": "^1.25.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native": "0.86.2",
+    "react-native-gesture-handler": "~2.32.0",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "~4.26.0",
+    "react-native-svg": "15.15.4",
+    "react-native-web": "^0.21.2",
+    "read-excel-file": "^9.3.4",
+    "string_decoder": "^1.3.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.2",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "check:v4": "node scripts/v4-regression-check.js",
+    "check:course-import:v4": "node scripts/course-import-fixture-check.js",
+    "prepare:android-course-fixture:v4": "node scripts/prepare-android-course-fixture-v4.js",
+    "check:task-rules:v4": "node scripts/task-rules-check.js",
+    "check:plan-rules:v4": "node scripts/plan-rules-check.js",
+    "check:ui:v4": "node scripts/ui-consistency-check.js",
+    "check:backup-rules:v4": "node scripts/backup-rules-check.js",
+    "check:notification-rules:v4": "node scripts/notification-rules-check.js",
+    "check:release-docs:v4": "node scripts/release-docs-check.js",
+    "check:legacy:v4": "node scripts/legacy-compat-check.js",
+    "check:ios:v4": "node scripts/ios-readiness-check.js",
+    "check:ios-bundle:v4": "expo export --platform ios --output-dir dist/ios-export",
+    "check:ios-prebuild:v4": "node scripts/ios-prebuild-check.js",
+    "check:factory:apple:v4": "node scripts/apple-factory-check.js",
+    "check:android-env": "node scripts/android-env-check.js",
+    "prepare:jdk17:v4": "powershell -ExecutionPolicy Bypass -File scripts/prepare-jdk17-v4.ps1",
+    "check:android-device:v4": "powershell -ExecutionPolicy Bypass -File scripts/check-android-device-v4.ps1",
+    "reconnect:android-device:v4": "powershell -ExecutionPolicy Bypass -File scripts/check-android-device-v4.ps1 -Reconnect",
+    "wait:android-device:v4": "powershell -ExecutionPolicy Bypass -File scripts/check-android-device-v4.ps1 -Reconnect -WaitSeconds 60",
+    "audit:release:v4": "node scripts/v4-release-audit.js",
+    "audit:completion:v4": "node scripts/v4-completion-audit.js",
+    "check:factory-local:v4": "node scripts/v4-factory-local-check.js",
+    "check:factory:v4": "node scripts/v4-factory-check.js",
+    "build:android:debug:v4": "powershell -ExecutionPolicy Bypass -File scripts/build-android-debug-v4.ps1",
+    "build:android:release:v4": "powershell -ExecutionPolicy Bypass -File scripts/build-android-release-v4.ps1",
+    "install:android:debug:v4": "powershell -ExecutionPolicy Bypass -File scripts/install-android-debug-v4.ps1 -Variant debug",
+    "install:android:release:v4": "powershell -ExecutionPolicy Bypass -File scripts/install-android-debug-v4.ps1 -Variant release",
+    "smoke:android:release:v4": "powershell -ExecutionPolicy Bypass -File scripts/smoke-android-release-v4.ps1",
+    "smoke:android:course-import:v4": "powershell -ExecutionPolicy Bypass -File scripts/smoke-android-course-import-v4.ps1",
+    "smoke:android:time:v4": "powershell -ExecutionPolicy Bypass -File scripts/smoke-android-time-v4.ps1",
+    "smoke:android:midnight:v4": "powershell -ExecutionPolicy Bypass -File scripts/smoke-android-time-v4.ps1 -Hour 00 -Minute 00 -TaskTitle V4Exact0000",
+    "build:ios:preview:v4": "npm run check:ios:v4 && npx eas-cli build --platform ios --profile preview",
+    "build:ios:production:v4": "npm run check:ios:v4 && npx eas-cli build --platform ios --profile production",
+    "submit:ios:testflight:v4": "npx eas-cli submit --platform ios --profile production",
+    "build:android": "npx eas-cli build --platform android --profile production"
+  },
+  "expo": {
+    "doctor": {
+      "reactNativeDirectoryCheck": {
+        "exclude": [
+          "@react-native-ml-kit/text-recognition"
+        ]
+      }
+    }
+  },
+  "private": true
+}
