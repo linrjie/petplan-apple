@@ -12,6 +12,7 @@
       "buildNumber": "1",
       "supportsTablet": false,
       "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
         "NSPhotoLibraryUsageDescription": "PetPlan 需要访问照片，以选择课表图片并在设备上完成文字识别。"
       }
     },
@@ -52,6 +53,12 @@
         }
       ],
       "@react-native-community/datetimepicker"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "612fbfe8-f3fc-420f-902e-61ac1dfa0132"
+      }
+    },
+    "owner": "linshuiyue"
   }
 }
